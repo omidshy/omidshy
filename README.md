@@ -20,4 +20,4 @@ Here are some ideas to get you started:
 [![AG bluesky](https://img.shields.io/badge/bluesky-dodgerblue?style=for-the-badge&logo=bluesky&logoColor=white&logoSize=auto)](https://bsky.app/profile/omidshy.bsky.social)
 [![AG Twitter](https://img.shields.io/badge/Twitter-darkslategray?style=for-the-badge&logo=X&logoColor=white&logoSize=auto)](https://x.com/omidshy)
 [![AG orcid](https://img.shields.io/badge/orcid-forestgreen?style=for-the-badge&logo=orcid&logoColor=white&logoSize=auto)](https://orcid.org/0000-0002-2088-8508)
-[![Stars](https://img.shields.io/github/stars/aligfellow?style=for-the-badge&color=0E9C9C&labelColor=222222)](https://github.com/omidshy)
+[![Stars](https://img.shields.io/github/stars/omidshy?style=for-the-badge&color=0E9C9C&labelColor=222222)](https://github.com/omidshy)
